@@ -1,0 +1,168 @@
+/* GENERAL STYLING */
+
+:root {
+  --start-glow: #e9c46a;
+  --end-glow: #e9c46a;
+}
+body {
+  margin: 0;
+  text-align: center;
+  font-family: HYWenHei, "DM Serif Display", serif;
+  background: linear-gradient(#f4a261, #2a9d8f);
+}
+img {
+  width: 250px;
+  height: 150px;
+}
+
+@keyframes glow {
+  from {
+    box-shadow: 0 0 5px -5px var(--start-glow);
+  }
+  to {
+    box-shadow: 0 0 10px 5px var(--end-glow);
+  }
+}
+
+/* ID & CLASSES */
+
+#hero {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-image: url(images/Natlan.png);
+  background-size: cover;
+  background-position: center;
+  padding: 20px;
+  color: #540b0e;
+}
+#hero h1 {
+  margin: 10px 0 5px;
+  background: #e76f51;
+  padding: 8px 16px;
+  border-radius: 4px;
+  color: #540b0e;
+}
+#hero h2 {
+  background: #e9c46a;
+  padding: 6px 12px;
+  border-radius: 5px;
+  z-index: 2;
+}
+#natlan_emblem {
+  margin: 0 auto 20px;
+  width: 160px;
+  filter: brightness(40%);
+  opacity: 75%;
+}
+
+#tribes {
+  margin: 30px 5px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 5px;
+}
+#tribes h3 {
+  flex-basis: 100%;
+  margin: 30px auto 50px;
+  color: #540b0e;
+  background: #e9c46a;
+  padding: 20px 16px;
+  border-radius: 8px;
+}
+
+.tribe_div {
+  min-width: 20vw;
+  background: #264653;
+  color: #d8e2dc;
+  border-radius: 10px;
+  padding: 20px;
+  flex: 1;
+}
+
+.tribe_img {
+  width: 200px;
+  height: 200px;
+  margin: 4px auto;
+  background-size: cover;
+  background-position: center;
+  border-radius: 50%;
+  animation: glow 2s infinite alternate;
+}
+
+#tepetlisaur {
+  background-image: url(images/Tepetlisaur.png);
+}
+#yumkasaur {
+  background-image: url(images/Yumkasaur.png);
+  --start-glow: #90a955;
+  --end-glow: #90a955;
+}
+#koholasaur {
+  background-image: url(images/Koholasaur.png);
+  --start-glow: #0077b6;
+  --end-glow: #0077b6;
+}
+#qucusaur {
+  background-image: url(images/Qucusaur.png);
+  --start-glow: #da627d;
+  --end-glow: #da627d;
+}
+#iktomisaur {
+  background-image: url(images/Iktomisaur.png);
+  --start-glow: #a3cef1;
+  --end-glow: #a3cef1;
+}
+#tatankasaur {
+  background-image: url(images/Tatankasaur.png);
+  --start-glow: #9d4edd;
+  --end-glow: #9d4edd;
+}
+
+#guide {
+  background: url(images/Mualani.png) no-repeat;
+  background-position: top right;
+  background-size: 800px;
+  height: 300px;
+  margin: 100px 10px;
+  padding: 50px 50vw 50px 30px;
+  border-radius: 6px;
+  text-align: end;
+  box-sizing: border-box;
+  box-shadow: inset 60vw 0 100px 0 #006d77;
+  color: #d8e2dc;
+}
+
+/* HOVER SECTION */
+
+.tribe_div:hover {
+  box-shadow: 0 0 5px #d8e2dc;
+  text-shadow: 0 0 10px #006d77;
+}
+
+#tepetlisaur:hover {
+  background-image: url(images/Nanatzcayan_Tribe.jpg);
+  outline: 1px solid #e9c46a;
+}
+#yumkasaur:hover {
+  background-image: url(images/Huitztlan_Tribe.jpg);
+  outline: 1px solid #90a955;
+}
+#koholasaur:hover {
+  background-image: url(images/Meztli_Tribe.jpg);
+  outline: 1px solid #0077b6;
+}
+#qucusaur:hover {
+  background-image: url(images/Quahuacan_Cliff.jpg);
+  outline: 1px solid #da627d;
+}
+#iktomisaur:hover {
+  background-image: url(images/Tezcatepetonco_Range.jpg);
+  outline: 1px solid #a3cef1;
+}
+#tatankasaur:hover {
+  background-image: url(images/Teteocan_Tribe.jpg);
+  outline: 1px solid #9d4edd;
+}
